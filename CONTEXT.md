@@ -77,3 +77,7 @@ Append exact modules and schemas, data dates, refresh commands, actual metrics, 
   - `uv run --locked ruff check .` → `All checks passed!`
   - `uv run --locked ruff format --check .` → `18 files already formatted`
 - **Limitations:** Option prices, implied vols (constant-at-inception 20d realized vol), transaction costs, and fills are simulated (not live quotes); unsecured overnight benchmarks proxy dual-leg funding; intermediate `cost_bps` snap to nearest trained Q-table cost bucket (`0, 2, 5, 10, 15 bps`); three named stress windows (`2020, 2022, 2023`) are labeled `in_sample_event`. See `docs/methods.md`.
+
+## Service integration
+
+Verified e667369 with the FastAPI service on 27 December 2026. The 29 Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
