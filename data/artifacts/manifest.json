@@ -1,0 +1,90 @@
+{
+  "project": "hedge-clock",
+  "built_utc": "2026-12-27T04:50:03Z",
+  "source_urls": {
+    "ecb_exr": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2019-10-01&endPeriod=2026-12-31&format=csvdata",
+    "ecb_estr": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&endPeriod=2026-12-31&format=csvdata",
+    "nyfed_effr": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2019-10-01&endDate=2026-12-31"
+  },
+  "raw_sources": {
+    "ecb_exr": {
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2019-10-01&endPeriod=2026-12-31&format=csvdata",
+      "raw_file": "data/raw/ecb_exr_usd_eur.csv",
+      "bytes": 385755,
+      "sha256": "1a32d1f3db82d6ce6ba25255a098549ff8152298b2b99eef6ee43599993c76df",
+      "obs_count": 1854,
+      "mode": "cached_raw",
+      "retrieved_utc": "2026-12-27T04:48:06Z",
+      "requested_start": "2019-10-01",
+      "requested_end": "2026-12-31"
+    },
+    "ecb_estr": {
+      "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?startPeriod=2019-10-01&endPeriod=2026-12-31&format=csvdata",
+      "raw_file": "data/raw/ecb_estr.csv",
+      "bytes": 575295,
+      "sha256": "98c4ec527e6b2e63877bcb7eab3e85ad58bb3bba7f02df61b65d41d063b0ddad",
+      "obs_count": 1853,
+      "mode": "cached_raw",
+      "retrieved_utc": "2026-12-27T04:48:06Z",
+      "requested_start": "2019-10-01",
+      "requested_end": "2026-12-31"
+    },
+    "nyfed_effr": {
+      "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2019-10-01&endDate=2026-12-31",
+      "raw_file": "data/raw/nyfed_effr.json",
+      "bytes": 512178,
+      "sha256": "722d4d27b850e8c87e229708d32a742b3e087ace35f64e14504366328fd2bc04",
+      "obs_count": 1814,
+      "mode": "cached_raw",
+      "retrieved_utc": "2026-12-27T04:48:06Z",
+      "requested_start": "2019-10-01",
+      "requested_end": "2026-12-31"
+    }
+  },
+  "snapshot_span": {
+    "first_date": "2019-10-02",
+    "last_date": "2026-12-24",
+    "aligned_rows": 1853,
+    "train_end_date": "2023-12-29",
+    "oos_start_date": "2024-01-02",
+    "train_rows": 1090,
+    "held_out_rows": 763
+  },
+  "option_model": {
+    "type": "Simulated EUR/USD European call (Garman-Kohlhagen), NOT live market quotes",
+    "notional_eur": 1000000.0,
+    "horizon_steps": 30,
+    "day_count": "ACT/360",
+    "volatility_rule": "Trailing 20-day realized FX vol at t=0 (strictly backward-looking)",
+    "publication_lag_rule": "Strict prior observation date (< trade date t) for \u20acSTR and EFFR policy inputs"
+  },
+  "artifacts": {
+    "market_series_csv": {
+      "path": "data/artifacts/market_series.csv",
+      "sha256": "b8462b3323057c0924caa984beddba3c3311c8ca8d64bba9255db954bdb9debf",
+      "bytes": 209316
+    },
+    "q_policy_json": {
+      "path": "data/artifacts/q_policy.json",
+      "sha256": "aff135db007243bffb0155277bcebd450b59106f3e1e339839b165a7a9c0eeeb",
+      "bytes": 85353
+    },
+    "eda_summary_json": {
+      "path": "data/artifacts/eda_summary.json",
+      "sha256": "434b858f9ad4eca905058bcf7c9d2cb29875f223f713252134c3c33f4c40b872",
+      "bytes": 4712
+    },
+    "eval_summary_json": {
+      "path": "data/artifacts/eval_summary.json",
+      "sha256": "4c38574cb54567d9dab7867574e2cd3638374eb31704bea3dbf8223d0c86443e",
+      "bytes": 20294
+    }
+  },
+  "eda_highlights": {
+    "annualized_vol_pct": 7.28,
+    "rate_gap_range_pct": [
+      0.579,
+      2.928
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "data_quality": {
+    "raw_counts": {
+      "ecb_exr_valid": 1854,
+      "ecb_exr_skipped": 0,
+      "ecb_estr_valid": 1853,
+      "ecb_estr_skipped": 0,
+      "nyfed_effr_valid": 1814,
+      "nyfed_effr_skipped": 0
+    },
+    "aligned_rows": 1853,
+    "dropped_pre_common_or_missing_prior": 1,
+    "first_date": "2019-10-02",
+    "last_date": "2026-12-24",
+    "train_rows": 1090,
+    "held_out_rows": 763,
+    "calendar_mismatch_days": {
+      "exr_days_without_same_day_estr": 1,
+      "exr_days_without_same_day_effr": 63
+    },
+    "publication_lag_check": {
+      "rule": "Strict prior observation date (< trade date t) for both \u20acSTR and EFFR policy inputs.",
+      "max_estr_lag_violation_count": 0,
+      "max_effr_lag_violation_count": 0,
+      "median_estr_lag_cal_days": 1,
+      "median_effr_lag_cal_days": 1
+    }
+  },
+  "spot_usd_per_eur": {
+    "min": 0.9565,
+    "p05": 1.0264,
+    "median": 1.1107,
+    "p95": 1.2052,
+    "max": 1.2338
+  },
+  "daily_log_returns": {
+    "count": 1852,
+    "mean_bps": -0.115,
+    "std_bps": 45.867,
+    "annualized_vol_pct": 7.28,
+    "skewness": 0.32,
+    "excess_kurtosis": 3.921,
+    "min_pct": -1.854,
+    "max_pct": 3.556
+  },
+  "rates_and_gap_pct": {
+    "estr_min": -0.593,
+    "estr_max": 3.913,
+    "effr_min": 0.04,
+    "effr_max": 5.33,
+    "gap_min": 0.579,
+    "gap_median": 1.444,
+    "gap_max": 2.928
+  },
+  "realized_vol_20d_pct": {
+    "p10": 4.13,
+    "median": 6.4,
+    "p90": 9.86,
+    "max": 18.15
+  },
+  "rate_gap_regimes": {
+    "low": {
+      "days": 549,
+      "share_pct": 29.63,
+      "mean_rate_gap_pct": 0.659,
+      "mean_realized_vol_pct": 6.58,
+      "ann_return_vol_pct": 6.82
+    },
+    "mid": {
+      "days": 747,
+      "share_pct": 40.31,
+      "mean_rate_gap_pct": 1.538,
+      "mean_realized_vol_pct": 6.25,
+      "ann_return_vol_pct": 6.62
+    },
+    "high": {
+      "days": 557,
+      "share_pct": 30.06,
+      "mean_rate_gap_pct": 2.211,
+      "mean_realized_vol_pct": 7.93,
+      "ann_return_vol_pct": 8.46
+    }
+  },
+  "by_year": {
+    "2019": {
+      "days": 63,
+      "spot_min": 1.0925,
+      "spot_max": 1.1234,
+      "mean_estr_pct": -0.543,
+      "mean_effr_pct": 1.653,
+      "mean_rate_gap_pct": 2.196,
+      "ann_vol_pct": 4.32
+    },
+    "2020": {
+      "days": 257,
+      "spot_min": 1.0707,
+      "spot_max": 1.2281,
+      "mean_estr_pct": -0.546,
+      "mean_effr_pct": 0.376,
+      "mean_rate_gap_pct": 0.922,
+      "ann_vol_pct": 7.72
+    },
+    "2021": {
+      "days": 258,
+      "spot_min": 1.1206,
+      "spot_max": 1.2338,
+      "mean_estr_pct": -0.568,
+      "mean_effr_pct": 0.079,
+      "mean_rate_gap_pct": 0.647,
+      "ann_vol_pct": 5.23
+    },
+    "2022": {
+      "days": 257,
+      "spot_min": 0.9565,
+      "spot_max": 1.1464,
+      "mean_estr_pct": -0.017,
+      "mean_effr_pct": 1.678,
+      "mean_rate_gap_pct": 1.695,
+      "ann_vol_pct": 10.19
+    },
+    "2023": {
+      "days": 255,
+      "spot_min": 1.0469,
+      "spot_max": 1.1255,
+      "mean_estr_pct": 3.197,
+      "mean_effr_pct": 5.02,
+      "mean_rate_gap_pct": 1.823,
+      "ann_vol_pct": 7.68
+    },
+    "2024": {
+      "days": 256,
+      "spot_min": 1.0389,
+      "spot_max": 1.1196,
+      "mean_estr_pct": 3.649,
+      "mean_effr_pct": 5.151,
+      "mean_rate_gap_pct": 1.503,
+      "ann_vol_pct": 5.99
+    },
+    "2025": {
+      "days": 255,
+      "spot_min": 1.0198,
+      "spot_max": 1.1837,
+      "mean_estr_pct": 2.182,
+      "mean_effr_pct": 4.217,
+      "mean_rate_gap_pct": 2.035,
+      "ann_vol_pct": 7.86
+    },
+    "2026": {
+      "days": 252,
+      "spot_min": 1.0678,
+      "spot_max": 1.1974,
+      "mean_estr_pct": 2.142,
+      "mean_effr_pct": 3.713,
+      "mean_rate_gap_pct": 1.571,
+      "ann_vol_pct": 5.57
+    }
+  },
+  "largest_daily_moves": [
+    {
+      "date": "2022-11-11",
+      "spot": 1.0308,
+      "daily_return_pct": 3.556,
+      "rate_gap_pct": 2.428,
+      "split": "train"
+    },
+    {
+      "date": "2025-04-03",
+      "spot": 1.1097,
+      "daily_return_pct": 2.721,
+      "rate_gap_pct": 1.913,
+      "split": "held_out"
+    },
+    {
+      "date": "2025-04-11",
+      "spot": 1.1346,
+      "daily_return_pct": 2.382,
+      "rate_gap_pct": 1.914,
+      "split": "held_out"
+    },
+    {
+      "date": "2024-11-06",
+      "spot": 1.0695,
+      "daily_return_pct": -1.854,
+      "rate_gap_pct": 1.667,
+      "split": "held_out"
+    },
+    {
+      "date": "2023-01-09",
+      "spot": 1.0696,
+      "daily_return_pct": 1.867,
+      "rate_gap_pct": 2.432,
+      "split": "train"
+    }
+  ]
+}
